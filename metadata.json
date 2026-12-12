@@ -1,0 +1,6 @@
+{
+  "name": "লেনদেন ম্যাচ",
+  "description": "ছবি ও পিডিএফ থেকে বিকাশ এবং নগদ লেনদেনের নাম্বার মিলিয়ে এক পৃষ্ঠায় সুন্দর পিডিএফ তৈরি করার অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
